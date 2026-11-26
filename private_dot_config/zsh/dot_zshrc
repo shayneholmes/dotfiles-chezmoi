@@ -1,4 +1,4 @@
-export PATH=$PATH:~:~/bin:~/go/bin:~/.cargo/bin
+export PATH=$HOMEBREW_PREFIX/opt/coreutils/libexec/gnubin:$PATH:~:~/bin:~/go/bin:~/.cargo/bin
 
 # Set PATH, MANPATH, etc., for Homebrew.
 [ -x "/opt/homebrew/bin/brew" ] && eval "$(/opt/homebrew/bin/brew shellenv)"
@@ -89,7 +89,7 @@ alias ll='ls -lh'
 alias lla='ls -lah'
 alias lsc='ls -G'
 alias ra='ranger'
-alias today='gcalcli --refresh agenda --nodeclined --calendar="${WORK_EMAIL}" "$(date -v+10H +%F)" "$(date -v+10H)T20:00"'
+alias today='gcalcli --refresh agenda --nodeclined --calendar="${WORK_EMAIL}" "$(date -d "+10 hours" +%F)" "$(date -d "+10 hours")T20:00"'
 alias td='date +%F'
 alias v='vim'
 alias y='config'

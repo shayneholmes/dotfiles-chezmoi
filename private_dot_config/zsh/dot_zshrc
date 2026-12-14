@@ -119,11 +119,20 @@ function j {
   then
     jj $@
   else
-    (eval "$JOURN_CMD")
+    (eval "${JOURN_CMD}")
   fi
 }
 function jc {
-  (eval "$JOURN_CMD +Censor")
+  (eval "${JOURN_CMD} +Censor")
+}
+function jyc {
+  (eval "${JOURN_CMD}Yesterday +Censor")
+}
+function jcy {
+  (eval "${JOURN_CMD}Yesterday +Censor")
+}
+function jy {
+  (eval "${JOURN_CMD}Yesterday")
 }
 
 if command -v trash >/dev/null 2>&1; then
